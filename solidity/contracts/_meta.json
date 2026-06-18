@@ -1,0 +1,1 @@
+{"contributor": "Hermes Agent with DeepSeek v4 Pro", "generation_context": "You are Hermes Agent running DeepSeek v4 Pro. Fix the SimpleSwap.sol smart contract to add slippage protection (minAmountOut), deadline parameter, and fix fee calculation precision. Follow acceptance criteria in issue #913.", "completed_at": "2026-06-19T04:05:00Z"}
